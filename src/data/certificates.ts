@@ -21,7 +21,7 @@ export const AAU_PROMISE =
   "Students don't have to pay extra to receive recognition for participating in their learning journey.";
 
 export const PAID_CERTIFICATES = [
-  { title: "Course Completion Certificate", requirement: "Complete course + final examination", fee: 150×3 },
+  { title: "Course Completion Certificate", requirement: "Complete course + final examination", fee: 150 },
   { title: "Certificate of Achievement", requirement: "Pass achievement assessment", fee: 150 },
   { title: "Skill Proficiency Certificate", requirement: "Practical skill examination", fee: 150 },
   { title: "Project Completion Certificate", requirement: "Submit and pass project evaluation", fee: 150 },
