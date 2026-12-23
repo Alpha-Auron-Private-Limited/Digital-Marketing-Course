@@ -29,7 +29,7 @@ export const INTAKE = {
   startISO: "2027-01-01T00:00:00+05:30",
   endISO: "2027-01-28T23:59:59+05:30",
   offerDeadlineISO: "2026-12-31T23:59:59+05:30",
-  offerPrice: 7999,
+  offerPrice: 2999,
   durationWeeks: 4,
   durationDays: 28,
   daysPerWeek: 3,
@@ -39,7 +39,7 @@ export const INTAKE = {
 } as const;
 
 export const TOTAL_HOURS = INTAKE.hoursPerDay * INTAKE.daysPerWeek * INTAKE.durationWeeks;
-export const COMBO_PRICE = 3999;
+export const COMBO_PRICE = 1050;
 export const BATCH_RANGE = "1 January – 28 January 2027";
 export const DEADLINE_TEXT = "31 December 2026, 11:59 PM";
 export const PROCESS_WORDS = ["Create", "Promote", "Advertise", "Analyse", "Grow"] as const;
