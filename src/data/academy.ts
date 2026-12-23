@@ -39,7 +39,7 @@ export const INTAKE = {
 } as const;
 
 export const TOTAL_HOURS = INTAKE.hoursPerDay * INTAKE.daysPerWeek * INTAKE.durationWeeks;
-export const COMBO_PRICE = 3150;
+export const COMBO_PRICE = 1050;
 export const BATCH_RANGE = "1 January – 28 January 2027";
 export const DEADLINE_TEXT = "31 December 2026, 11:59 PM";
 export const PROCESS_WORDS = ["Create", "Promote", "Advertise", "Analyse", "Grow"] as const;
