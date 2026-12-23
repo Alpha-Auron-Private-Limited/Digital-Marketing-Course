@@ -21,13 +21,13 @@ export const AAU_PROMISE =
   "Students don't have to pay extra to receive recognition for participating in their learning journey.";
 
 export const PAID_CERTIFICATES = [
-  { title: "Course Completion Certificate", requirement: "Complete course + final examination", fee: 499 },
-  { title: "Certificate of Achievement", requirement: "Pass achievement assessment", fee: 399 },
-  { title: "Skill Proficiency Certificate", requirement: "Practical skill examination", fee: 799 },
-  { title: "Project Completion Certificate", requirement: "Submit and pass project evaluation", fee: 499 },
-  { title: "Certificate of Competency", requirement: "Pass comprehensive competency test", fee: 999 },
-  { title: "Certificate of Excellence", requirement: "Meet outstanding performance criteria", fee: 499 },
-  { title: "Professional Development Certificate", requirement: "Complete advanced assessment", fee: 999 },
+  { title: "Course Completion Certificate", requirement: "Complete course + final examination", fee: 150 },
+  { title: "Certificate of Achievement", requirement: "Pass achievement assessment", fee: 150 },
+  { title: "Skill Proficiency Certificate", requirement: "Practical skill examination", fee: 150 },
+  { title: "Project Completion Certificate", requirement: "Submit and pass project evaluation", fee: 150 },
+  { title: "Certificate of Competency", requirement: "Pass comprehensive competency test", fee: 150 },
+  { title: "Certificate of Excellence", requirement: "Meet outstanding performance criteria", fee: 150 },
+  { title: "Professional Development Certificate", requirement: "Complete advanced assessment", fee: 150 },
 ];
 
 export const PAID_TOTAL = PAID_CERTIFICATES.reduce((sum, c) => sum + c.fee, 0);
